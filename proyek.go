@@ -49,7 +49,7 @@ func main() {
 
 		fmt.Println("\n------- Hasil ----------")
 		fmt.Println("Nama mahasiswa: ", nama)
-		fmt.Println("Kelas: ", kelasIndex)
+		fmt.Printf("Kelas: %c\n", kelasIndex)
 		fmt.Println("Nilai rata-rata: ", rataRata)
 
 		if statusLulus {
