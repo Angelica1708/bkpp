@@ -5,6 +5,7 @@ import "fmt"
 func main() {
 	var nama string
 	var kelasIndex byte
+	var kelasInput string
 	var nilaiTugas int
 	var nilaiUjian, rataRata float64
 	var statusLulus bool
@@ -20,8 +21,9 @@ func main() {
 		fmt.Print("Masukkan nama mahasiswa: ")
 		fmt.Scan(&nama)
 
-		fmt.Print("Masukkan kelas (A/B/C): ")
-		fmt.Scanf(" %c", &kelasIndex)
+		fmt.Print("Masukkan kelas (A/B/C):")
+		fmt.Scan(&kelasInput)
+		kelasIndex = kelasInput[0]
 
 		fmt.Print("Masukkan nilai tugas: ")
 		fmt.Scan(&nilaiTugas)
