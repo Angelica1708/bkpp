@@ -6,7 +6,7 @@ func main() {
 	var nama string
 	var kelasIndex byte
 	var nilaiTugas int
-	var nilaiUjian float64
+	var nilaiUjian, rataRata float64
 	var statusLulus bool
 	var rataTertinggi float64 = -1
 	var namaTertinggi string
@@ -21,7 +21,7 @@ func main() {
 		fmt.Scan(&nama)
 
 		fmt.Print("Masukkan kelas (A/B/C): ")
-		fmt.Scan(&kelasIndex)
+		fmt.Scanf(" %c", &kelasIndex)
 
 		fmt.Print("Masukkan nilai tugas: ")
 		fmt.Scan(&nilaiTugas)
