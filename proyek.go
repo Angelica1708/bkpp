@@ -57,19 +57,19 @@ func main() {
 		if statusLulus {
 			fmt.Println("Status kelulusan: LULUS")
 		} else {
-			fmt.Println("Status kelulusan: FALSE")
+			fmt.Println("Status kelulusan: TIDAK LULUS")
 		}
 
 		fmt.Print("\n Input data lain? (y/n): ")
 		fmt.Scan(&ulang)
 
-		fmt.Println("------- Peringkat -------")
-		if rataTertinggi >= 0 {
-			fmt.Println("Rata-rata tertinggi: ", rataTertinggi)
-			fmt.Println("Diraih oleh: ", namaTertinggi)
-		}
-
-		fmt.Println("Progra selesai. Terima kasih!!")
-
 	}
+
+	fmt.Println("------- Peringkat -------")
+	if rataTertinggi >= 0 {
+		fmt.Println("Rata-rata tertinggi: ", rataTertinggi)
+		fmt.Println("Diraih oleh: ", namaTertinggi)
+	}
+
+	fmt.Println("Progra selesai. Terima kasih!!")
 }
