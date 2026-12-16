@@ -13,7 +13,7 @@ func main() {
 	var namaTertinggi string
 	var ulang string = "y"
 
-	for ulang == "y" {
+	for ulang == "y" || ulang == "Y" {
 		fmt.Println("\n---------------------------------------------")
 		fmt.Println("     Program Penentu Kelulusan Mahasiswa")
 		fmt.Println("-----------------------------------------------")
@@ -35,6 +35,11 @@ func main() {
 
 		fmt.Print("Masukkan nilai ujian (desimal): ")
 		fmt.Scan(&nilaiUjian)
+
+		for nilaiUjian < 0 || nilaiUjian > 100 {
+			fmt.Print("Input tidak valid! Masukkan nilai ujian (desimal): ")
+			fmt.Scan(&nilaiUjian)
+		}
 
 		rataRata = (0.4 * float64(nilaiTugas)) + (0.6 * nilaiUjian)
 
@@ -63,6 +68,11 @@ func main() {
 		fmt.Print("\n Input data lain? (y/n): ")
 		fmt.Scan(&ulang)
 
+		for ulang != "y" && ulang != "Y" && ulang != "n" && ulang != "N" {
+			fmt.Print("Input tidak valid! Masukkan (y/n): ")
+			fmt.Scan(&ulang)
+		}
+
 	}
 
 	fmt.Println("------- Peringkat -------")
@@ -71,5 +81,5 @@ func main() {
 		fmt.Println("Diraih oleh: ", namaTertinggi)
 	}
 
-	fmt.Println("Progra selesai. Terima kasih!!")
+	fmt.Println("Program selesai. Terima kasih!!")
 }
