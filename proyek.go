@@ -25,6 +25,12 @@ func main() {
 		fmt.Scan(&kelasInput)
 		kelasIndex = kelasInput[0]
 
+		for kelasIndex != 'A' && kelasIndex != 'B' && kelasIndex != 'C' {
+			fmt.Print("Input tidak valid! Masukkan kelas (A/B/C): ")
+			fmt.Scan(&kelasInput)
+			kelasIndex = kelasInput[0]
+		}
+
 		fmt.Print("Masukkan nilai tugas: ")
 		fmt.Scan(&nilaiTugas)
 
